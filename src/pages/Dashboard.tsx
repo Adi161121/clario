@@ -22,6 +22,7 @@ const statsGridVariants = {
 }
 
 export function Dashboard({ searchQuery, onViewAll, onViewDetails }: DashboardProps) {
+  const today = new Date()
   const [dateRange, setDateRange] = useState<DateRange>('12 months')
   const [isSalesMenuOpen, setIsSalesMenuOpen] = useState(false)
   const salesMenuRef = useRef<HTMLDivElement>(null)
@@ -119,7 +120,9 @@ export function Dashboard({ searchQuery, onViewAll, onViewDetails }: DashboardPr
           <h1>Good morning, Jordan</h1>
           <p>
             Today's store activity <span aria-hidden="true">·</span>{' '}
-            <time dateTime="2024-11-11">Monday, November 11, 2024</time>
+            <time dateTime={`${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`}>
+              {today.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })}
+            </time>
           </p>
         </div>
         <button className="button button--primary" onClick={() => toast.info('Your report is being prepared.')}>
