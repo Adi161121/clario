@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --color-canvas: #f3f4f6;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f3f4f6;
+  --color-text-primary: #111111;
+  --color-text-secondary: #374151;
+  --color-text-muted: #4b5563;
+  --color-border: #e5e7eb;
+  --color-border-subtle: #e5e7eb;
+  --color-brand: #111111;
+  --color-brand-hover: #333333;
+  --color-brand-mid: #111111;
+  --color-brand-soft: #e5e7eb;
+  --color-brand-wash: #f9fafb;
+  --color-on-brand: #ffffff;
+  --color-focus: #111111;
+  --color-success: #166534;
+  --color-success-soft: #dcfce7;
+  --color-warning: #713f12;
+  --color-warning-soft: #fef9c3;
+  --color-danger: #4b5563;
+  --color-danger-soft: #e5e7eb;
+  --color-chart-revenue: #2563eb;
+  --color-chart-sales: #e5e7eb;
+  --color-chart-sales-active: #3b82f6;
+  --color-overlay: rgb(17 17 17 / 36%);
+  --shadow-card:
+    0px 0px 0px 1px rgb(17 17 17 / 6%),
+    0px 1px 2px -1px rgb(17 17 17 / 6%),
+    0px 2px 4px 0px rgb(17 17 17 / 4%);
+  --shadow-tooltip: rgb(17 17 17 / 8%);
+  --shadow-popover: rgb(17 17 17 / 12%);
+  --shadow-brand: rgb(17 17 17 / 16%);
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--color-text-primary);
+  background: var(--color-canvas);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-canvas);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: var(--color-brand);
+  background: var(--color-brand-soft);
+}

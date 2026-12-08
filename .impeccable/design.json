@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T15:54:06.369+05:30",
+  "title": "Design System: Clario",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Cool-Gray Canvas",
+        "canonical": "#F3F4F6",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F3F4F6"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#FFFFFF"]
+      },
+      "surface-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Gray Surface",
+        "canonical": "#F3F4F6",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Near-Black Text",
+        "canonical": "#111111",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#F3F4F6"]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Charcoal",
+        "canonical": "#374151",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB"]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "canonical": "#4B5563",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Crisp Border",
+        "canonical": "#E5E7EB",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Border",
+        "canonical": "#E5E7EB",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Near Black",
+        "canonical": "#111111",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#FFFFFF"]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Action Hover",
+        "canonical": "#333333",
+        "tonalRamp": ["#111111", "#1F2937", "#333333", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#FFFFFF"]
+      },
+      "primary-mid": {
+        "role": "primary",
+        "displayName": "Primary Mid",
+        "canonical": "#111111",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#FFFFFF"]
+      },
+      "primary-soft": {
+        "role": "primary",
+        "displayName": "Selected Gray",
+        "canonical": "#E5E7EB",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "primary-wash": {
+        "role": "primary",
+        "displayName": "Surface Wash",
+        "canonical": "#F9FAFB",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#F9FAFB"]
+      },
+      "on-primary": {
+        "role": "neutral",
+        "displayName": "On Primary",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#111111", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB", "#FFFFFF"]
+      },
+      "success": {
+        "role": "secondary",
+        "displayName": "Positive Green",
+        "canonical": "#166534",
+        "tonalRamp": ["#14532D", "#166534", "#15803D", "#16A34A", "#22C55E", "#4ADE80", "#86EFAC", "#DCFCE7"]
+      },
+      "success-soft": {
+        "role": "secondary",
+        "displayName": "Positive Green Wash",
+        "canonical": "#DCFCE7",
+        "tonalRamp": ["#14532D", "#166534", "#15803D", "#16A34A", "#22C55E", "#4ADE80", "#86EFAC", "#DCFCE7"]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "Pending Text",
+        "canonical": "#713F12",
+        "tonalRamp": ["#422006", "#713F12", "#854D0E", "#A16207", "#CA8A04", "#EAB308", "#FACC15", "#FEF9C3"]
+      },
+      "warning-soft": {
+        "role": "tertiary",
+        "displayName": "Pending Wash",
+        "canonical": "#FEF9C3",
+        "tonalRamp": ["#422006", "#713F12", "#854D0E", "#A16207", "#CA8A04", "#EAB308", "#FACC15", "#FEF9C3"]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Refunded Gray",
+        "canonical": "#4B5563",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB"]
+      },
+      "danger-soft": {
+        "role": "tertiary",
+        "displayName": "Refunded Gray Wash",
+        "canonical": "#E5E7EB",
+        "tonalRamp": ["#111111", "#1F2937", "#374151", "#4B5563", "#6B7280", "#9CA3AF", "#D1D5DB", "#E5E7EB"]
+      },
+      "chart-revenue": {
+        "role": "tertiary",
+        "displayName": "Revenue Series",
+        "canonical": "#2563EB",
+        "tonalRamp": ["#1E3A8A", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#BFDBFE", "#DBEAFE"]
+      },
+      "chart-sales": {
+        "role": "tertiary",
+        "displayName": "Sales Inactive Bars",
+        "canonical": "#E5E7EB",
+        "tonalRamp": ["#9CA3AF", "#D1D5DB", "#E5E7EB", "#E5E7EB", "#E5E7EB", "#F3F4F6", "#F9FAFB", "#FFFFFF"]
+      },
+      "chart-sales-active": {
+        "role": "tertiary",
+        "displayName": "Sales Active Bar",
+        "canonical": "#3B82F6",
+        "tonalRamp": ["#1E3A8A", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#BFDBFE", "#DBEAFE"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Manrope Page Display",
+        "purpose": "Page titles and the primary visual hierarchy."
+      },
+      "title": {
+        "displayName": "Manrope Numeric Title",
+        "purpose": "KPI values and prominent totals."
+      },
+      "body": {
+        "displayName": "Segoe UI Body",
+        "purpose": "Body copy, controls, and interface labels."
+      },
+      "label": {
+        "displayName": "Segoe UI Label",
+        "purpose": "Small metadata, table headers, badges, and compact controls."
+      },
+      "mono": {
+        "displayName": "Segoe UI Mono Identifier",
+        "purpose": "Transaction identifiers and compact technical strings."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0px 0px 0px 1px rgb(17 17 17 / 6%), 0px 1px 2px -1px rgb(17 17 17 / 6%), 0px 2px 4px 0px rgb(17 17 17 / 4%)",
+        "purpose": "Low ambient separation for cards and panels."
+      },
+      {
+        "name": "primary-halo",
+        "value": "0 3px 8px rgb(17 17 17 / 16%)",
+        "purpose": "Restrained near-black depth under primary actions."
+      },
+      {
+        "name": "popover",
+        "value": "0 12px 32px rgb(17 17 17 / 12%)",
+        "purpose": "Floating profile and notification menus."
+      },
+      {
+        "name": "tooltip",
+        "value": "0 8px 24px rgb(17 17 17 / 8%)",
+        "purpose": "Chart tooltip elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "nav-state",
+        "value": "140ms ease",
+        "purpose": "Navigation text and background state transitions."
+      },
+      {
+        "name": "button-state",
+        "value": "120ms ease",
+        "purpose": "Button transform and background transitions."
+      },
+      {
+        "name": "sidebar-state",
+        "value": "200ms ease",
+        "purpose": "Mobile sidebar entrance and exit."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.15s ease-out",
+        "purpose": "Short fallback for state transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop-wide",
+        "value": "1500px",
+        "purpose": "Adds wider page-side gutters."
+      },
+      {
+        "name": "tablet",
+        "value": "1150px",
+        "purpose": "Two-column KPI grid and tighter page gutters."
+      },
+      {
+        "name": "mobile-nav",
+        "value": "850px",
+        "purpose": "Off-canvas sidebar and single chart columns."
+      },
+      {
+        "name": "mobile",
+        "value": "600px",
+        "purpose": "Compact topbar, page padding, cards, and two-column summaries."
+      },
+      {
+        "name": "minimum",
+        "value": "320px",
+        "purpose": "Mobile minimum supported viewport width."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The compact primary action used to download a report.",
+      "html": "<button class=\"ds-btn-primary\">Download report</button>",
+      "css": ".ds-btn-primary{display:inline-flex;min-height:38px;align-items:center;justify-content:center;gap:8px;padding:0 13px;border:1px solid transparent;border-radius:7px;color:var(--color-on-brand,#FFFFFF);background:var(--color-brand,#111111);box-shadow:0 3px 8px rgb(17 17 17 / 16%);cursor:pointer;font-family:'Segoe UI',sans-serif;font-size:11px;font-weight:600;transition:transform 120ms ease,background 120ms ease}.ds-btn-primary:hover{background:var(--color-brand-hover,#333333)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:3px solid var(--color-focus,#111111);outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Lower-emphasis bordered action paired with panels and tables.",
+      "html": "<button class=\"ds-btn-secondary\">Export</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;min-height:38px;align-items:center;justify-content:center;gap:8px;padding:0 13px;border:1px solid var(--color-border,#E5E7EB);border-radius:7px;color:var(--color-text-secondary,#374151);background:var(--color-surface,#FFFFFF);cursor:pointer;font-family:'Segoe UI',sans-serif;font-size:11px;font-weight:600;transition:transform 120ms ease,background 120ms ease}.ds-btn-secondary:hover{background:var(--color-surface-subtle,#F3F4F6)}.ds-btn-secondary:active{transform:translateY(1px)}.ds-btn-secondary:focus-visible{outline:3px solid var(--color-focus,#111111);outline-offset:2px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Topbar transaction search with muted iconography and shortcut affordance.",
+      "html": "<label class=\"ds-search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input class=\"ds-search-input\" aria-label=\"Search transactions\" placeholder=\"Search transactions...\"><kbd>Ctrl K</kbd></label>",
+      "css": ".ds-search{display:flex;width:min(390px,42vw);height:38px;align-items:center;gap:10px;padding:0 10px;border:1px solid var(--color-border,#E5E7EB);border-radius:8px;color:var(--color-text-muted,#4B5563);background:var(--color-surface,#FFFFFF)}.ds-search:focus-within{border-color:var(--color-brand-mid,#111111);box-shadow:0 0 0 3px var(--color-brand-soft,#E5E7EB)}.ds-search-input{width:100%;min-width:0;border:0;outline:0;color:var(--color-text-primary,#111111);background:transparent;font-family:'Segoe UI',sans-serif;font-size:12px}.ds-search-input::placeholder{color:var(--color-text-muted,#4B5563)}.ds-search kbd{flex:0 0 auto;padding:3px 5px;border:1px solid var(--color-border-subtle,#E5E7EB);border-radius:4px;color:var(--color-text-muted,#4B5563);background:var(--color-surface-subtle,#F3F4F6);font-family:inherit;font-size:9px}"
+    },
+    {
+      "name": "Navigation Item",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Sidebar destination row with near-black active state and gray fill.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><button class=\"ds-nav-item ds-nav-item-active\" aria-current=\"page\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/></svg><span>Dashboard</span></button></nav>",
+      "css": ".ds-nav{display:grid;gap:5px;width:100%}.ds-nav-item{display:flex;align-items:center;gap:12px;width:100%;min-height:43px;padding:0 12px;border:0;border-radius:8px;color:var(--color-text-secondary,#374151);background:transparent;cursor:pointer;text-align:left;font-family:'Segoe UI',sans-serif;font-size:12px;transition:color 140ms ease,background 140ms ease}.ds-nav-item:hover{color:var(--color-brand,#111111);background:var(--color-brand-wash,#F9FAFB)}.ds-nav-item-active{color:var(--color-brand,#111111);background:var(--color-brand-soft,#E5E7EB);font-weight:600}.ds-nav-item:focus-visible{outline:3px solid var(--color-focus,#111111);outline-offset:2px}"
+    },
+    {
+      "name": "Content Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Primary white panel for KPI detail, charts, analytics, and summaries.",
+      "html": "<article class=\"ds-card\"><span class=\"ds-card-label\">Revenue</span><strong class=\"ds-card-value\">$48,294</strong></article>",
+      "css": ".ds-card{min-width:0;padding:19px;border:1px solid transparent;border-radius:12px;background:var(--color-surface,#FFFFFF);box-shadow:0px 0px 0px 1px rgb(17 17 17 / 6%),0px 1px 2px -1px rgb(17 17 17 / 6%),0px 2px 4px 0px rgb(17 17 17 / 4%)}.ds-card-label{display:block;margin-bottom:10px;color:var(--color-text-muted,#4B5563);font-family:'Segoe UI',sans-serif;font-size:11px}.ds-card-value{color:var(--color-text-primary,#111111);font-family:Manrope,sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.8px}"
+    },
+    {
+      "name": "Completed Status",
+      "kind": "chip",
+      "refersTo": "status-completed",
+      "description": "Soft-green pill with an explicit Completed label.",
+      "html": "<span class=\"ds-status ds-status-completed\">Completed</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;padding:4px 8px;border-radius:20px;font-family:'Segoe UI',sans-serif;font-size:9px;font-weight:600}.ds-status:before{width:5px;height:5px;margin-right:5px;border-radius:50%;background:currentColor;content:''}.ds-status-completed{color:var(--color-success,#166534);background:var(--color-success-soft,#DCFCE7)}"
+    },
+    {
+      "name": "Pending Status",
+      "kind": "chip",
+      "refersTo": "status-pending",
+      "description": "Pale-yellow pill with an explicit Pending label.",
+      "html": "<span class=\"ds-status ds-status-pending\">Pending</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;padding:4px 8px;border-radius:20px;font-family:'Segoe UI',sans-serif;font-size:9px;font-weight:600}.ds-status:before{width:5px;height:5px;margin-right:5px;border-radius:50%;background:currentColor;content:''}.ds-status-pending{color:var(--color-warning,#713F12);background:var(--color-warning-soft,#FEF9C3)}"
+    },
+    {
+      "name": "Refunded Status",
+      "kind": "chip",
+      "refersTo": "status-refunded",
+      "description": "Gray pill with an explicit Refunded label.",
+      "html": "<span class=\"ds-status ds-status-refunded\">Refunded</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;padding:4px 8px;border-radius:20px;font-family:'Segoe UI',sans-serif;font-size:9px;font-weight:600}.ds-status:before{width:5px;height:5px;margin-right:5px;border-radius:50%;background:currentColor;content:''}.ds-status-refunded{color:var(--color-danger,#4B5563);background:var(--color-danger-soft,#E5E7EB)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Merchant Index",
+    "overview": "Clario presents a quiet, scan-first operating view: a cool-gray canvas, white analysis surfaces, and near-black typography keep store performance legible. Near-black leads actions and navigation; vibrant blue marks Revenue, muted gray keeps inactive Sales bars quiet, and a subtle blue gradient highlights the hovered bar. Soft green, yellow, and gray pills clarify growth and transaction status.",
+    "keyCharacteristics": [
+      "Cool-gray canvas with crisp white surfaces",
+      "Near-black actions and primary text; charcoal and gray text roles",
+      "Vibrant blue Revenue line and muted-gray Sales bars with a blue hover gradient",
+      "Explicit text labels for statuses and chart series"
+    ],
+    "rules": [
+      {
+        "name": "The Single-Action Rule",
+        "body": "Keep near-black as the primary action and selection color. Reserve blue for Revenue and active Sales data, and green, yellow, and gray for growth and status pills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Explicit-State Rule",
+        "body": "Use soft green for Completed, pale yellow for Pending, and gray for Refunded, always paired with an explicit status label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Labeled-Series Rule",
+        "body": "Revenue uses #2563EB; inactive Sales bars use #E5E7EB and the hovered bar uses a subtle #3B82F6 gradient. Keep labels in legends and tooltips.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numeral Anchoring Rule",
+        "body": "Page and metric values use Manrope when numbers need emphasis; supporting prose and controls remain Segoe UI.",
+        "section": "typography"
+      },
+      {
+        "name": "The Scan-First Grid Rule",
+        "body": "Lead with the Dashboard greeting, followed by a spacious continuous KPI band, analysis panels, and transaction details in scan order.",
+        "section": "layout"
+      },
+      {
+        "name": "The Quiet-Lift Rule",
+        "body": "Do not use hard offset shadows or dramatic depth. Lift only enough to separate an interactive or floating surface from the cool-gray canvas.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Rounded-Utility Rule",
+        "body": "Larger radii belong to containers; compact controls, tabs, and icon tiles use 7-9px corners.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use cool-gray canvas and white surfaces for the scan-first operating hierarchy.",
+      "Do keep near-black concentrated on primary actions, active navigation, and focus.",
+      "Do reserve blue for the Revenue line and active Sales bar; keep inactive Sales bars muted gray.",
+      "Do preserve Manrope for brand and emphasized numerals and Segoe UI for body copy.",
+      "Do keep cards at 12px radius and low ambient elevation.",
+      "Do preserve the continuous 4-cell KPI surface and 70:30 Revenue/Sales split on wide layouts.",
+      "Do collapse the fixed sidebar at 850px and preserve table reading via horizontal overflow."
+    ],
+    "donts": [
+      "Don't use color outside the specified chart and status roles or introduce decorative gradients.",
+      "Don't use coded status names or decorative gradients.",
+      "Don't replace the neutral hierarchy with heavy borders or dramatic shadows.",
+      "Don't use hard offset shadows or oversized decorative depth.",
+      "Don't use bright full-area brand backgrounds outside primary actions and selected small surfaces.",
+      "Don't remove status labels or chart-series labels and rely on color alone."
+    ]
+  }
+}
