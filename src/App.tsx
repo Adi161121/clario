@@ -3,6 +3,7 @@ import { Navbar } from './components/Navbar'
 import { Sidebar } from './components/Sidebar'
 import { Analytics } from './pages/Analytics'
 import { Dashboard } from './pages/Dashboard'
+import { Login } from './pages/Login'
 import { Transactions } from './pages/Transactions'
 import { Toaster } from 'sonner'
 import type { PageName } from './types/dashboard'
@@ -24,15 +25,22 @@ function App() {
   const [activePage, setActivePage] = useState<PageName>(getPageFromPathname)
   const [searchQuery, setSearchQuery] = useState('')
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
+  const [isLoginPage, setIsLoginPage] = useState(
+    () => window.location.pathname.replace(/\/+$/, '') === '/login',
+  )
 
   const navigateTo = (page: PageName, search = '') => {
     const pathname = page === 'Dashboard' ? '/' : `/${page.toLowerCase()}`
     window.history.pushState(null, '', `${pathname}${search}`)
     setActivePage(page)
+    setIsLoginPage(false)
   }
 
   useEffect(() => {
-    const syncPageWithLocation = () => setActivePage(getPageFromPathname())
+    const syncPageWithLocation = () => {
+      setActivePage(getPageFromPathname())
+      setIsLoginPage(window.location.pathname.replace(/\/+$/, '') === '/login')
+    }
     window.addEventListener('popstate', syncPageWithLocation)
     return () => window.removeEventListener('popstate', syncPageWithLocation)
   }, [])
@@ -71,6 +79,10 @@ function App() {
         searchQuery={searchQuery}
       />
     )
+  }
+
+  if (isLoginPage) {
+    return <Login onAuthenticated={() => navigateTo('Dashboard')} />
   }
 
   return (
