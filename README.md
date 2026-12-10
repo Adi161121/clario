@@ -23,3 +23,9 @@ Run the production build and lint checks with:
 npm run build
 npm run lint
 ```
+
+## Supabase environment variables
+
+The app reads `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` when Vite builds the client. Set both variables for the Vercel deployment environment you use (Production, Preview, or Development), then create a new deployment; changing dashboard variables does not update an already-built deployment.
+
+These `VITE_*` values are included in the browser bundle. Use only the Supabase project URL and publishable/anon key here—never a service-role key.
